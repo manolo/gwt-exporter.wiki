@@ -1,6 +1,6 @@
 Exporting libraries developed in GWT to javascript.
 
-  * [Spanish version of this article](http://code.google.com/p/gwtchismes/wiki/Tutorial_ExportingGwtLibrariesToJavascript_es)
+  * [Spanish version of this article](Exportando-GWT-a-JS)
 
 
 # Introduction #
